@@ -1,0 +1,42 @@
+body {
+  background-color: #14213d;   /* soft blue-grey */
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 24px;
+  font-family: Georgia, serif;
+  line-height: 1.6;
+  color: #fdfdfd;
+}
+h1, h2 { color: #f3ece0; }
+section { margin-top: 48px; }
+
+header {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.profile-pic {
+  width: 240px;
+  height: 240px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+@media (max-width: 500px) {
+  header {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+}
+article {
+  background-color: #003f92;
+  padding: 20px;
+  border-radius: 10px;
+  border-top: 4px solid #e07a3f;
+}
