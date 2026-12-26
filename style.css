@@ -40,3 +40,5 @@ article {
   border-radius: 10px;
   border-top: 4px solid #e07a3f;
 }
+article + article { margin-top: 20px; }
+a { color: #ffd0b0; }
