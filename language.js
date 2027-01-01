@@ -22,7 +22,7 @@ const danish = {
   "Analysed a manufacturing company's SQL database, identifying redundant data and structural issues linked to its ERP system. I used Copilot and an AI assistant to help map the database.":
     "Jeg analyserede en produktionsvirksomheds SQL-database og identificerede overflødige data og strukturelle problemer knyttet til virksomhedens ERP-system. Jeg brugte Copilot og en AI-assistent som hjælp til at kortlægge databasen.",
   "A documented analysis of the consequences of an unmaintained database, and an application for employee time management.":
-    "En dokumenteret analyse af konsekvenserne ved en database, der ikke vedligeholdes, og en applikation til medarbejdernes tidsstyring.",
+    "En dokumenteret analyse af konsekvenserne ved en database, der ikke vedligeholdes, og en applikation til medarbejdernes tidsregistrering.",
   "Notification System for Bunker 43": "Notifikationssystem til Bunker 43",
   "I developed a project for Bunker 43, who wanted a notification system that could be connected to their monitoring system for a care home. I worked with technologies such as Hangfire and Firebase to create an automated system for Bunker 43. The challenge was establishing cooperation between the different technologies.":
     "Jeg udviklede et projekt for Bunker 43, som ønskede et notifikationssystem, der kunne forbindes med deres overvågningssystem til et plejehjem. Jeg arbejdede med teknologier som Hangfire og Firebase for at skabe et automatiseret system til Bunker 43. Udfordringen var at få de forskellige teknologier til at arbejde sammen.",
