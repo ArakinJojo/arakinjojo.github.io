@@ -42,3 +42,52 @@ article {
 }
 article + article { margin-top: 20px; }
 a { color: #ffd0b0; }
+
+.skill-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  list-style: none;
+  padding: 0;
+  margin: 0 0 20px;
+}
+
+.skill-list li {
+  background-color: #14213d;
+  padding: 6px 14px;
+  border-radius: 6px;
+}
+
+.skill-list li {
+  position: relative;
+  cursor: grab;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: none;
+  transition: transform 0.5s cubic-bezier(0.3, 1.8, 0.5, 1);
+}
+
+.skill-list li:hover {
+  transform: translateY(-4px) rotate(-2deg);
+}
+
+.skill-list li.dragging {
+  cursor: grabbing;
+  transition: none;
+  z-index: 10;
+}
+
+.skill-list li {
+  transition: transform 0.5s cubic-bezier(0.3, 1.8, 0.5, 1),
+              box-shadow 0.3s, background-color 0.3s;
+}
+
+.skill-list li:hover,
+.skill-list li.dragging {
+  background-color: #24407a;
+  box-shadow: 0 0 8px #ffb27a, 0 0 24px #e07a3f;
+}
+
+.skill-list li.dragging {
+  transition: box-shadow 0.3s, background-color 0.3s;
+}
