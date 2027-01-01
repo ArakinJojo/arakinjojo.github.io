@@ -3,7 +3,7 @@
 const danish = {
   // Header
   "A generalist with degrees in Computer Science and English and Cultural Studies":
-    "Generalist med uddannelser i datalogi samt engelsk og kulturstudier",
+    "Formidler med uddannelser i datalogi samt engelsk og kulturstudier",
   "Email": "E-mail",
 
   // Introduction
