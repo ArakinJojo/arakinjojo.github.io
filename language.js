@@ -17,6 +17,11 @@ const danish = {
   // Projects
   "Projects": "Projekter",
   "Result:": "Resultat:",
+  "Instagram Reel for the Student Council": "Instagram-reel for de studerendes råd",
+"I helped make a reel encouraging students to join our activities, and I appear in it myself. [What you did: idea, filming, editing]":
+  "Jeg var med til at lave en reel, der skulle få flere studerende med til vores aktiviteter, og jeg medvirker selv i den. Jeg var med foran kameraet og formidlede budskabet til vores medstuderende.",
+"[Number] views on Instagram.": "+800 visninger på Instagram.",
+"Watch the reel": "Se reelen, og grin",
   "Database Analysis for a Manufacturing Company":
     "Databaseanalyse for en produktionsvirksomhed",
   "Analysed a manufacturing company's SQL database, identifying redundant data and structural issues linked to its ERP system. I used Copilot and an AI assistant to help map the database.":
