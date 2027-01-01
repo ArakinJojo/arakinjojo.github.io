@@ -18,7 +18,7 @@ const danish = {
   "Projects": "Projekter",
   "Result:": "Resultat:",
   "Instagram Reel for the Student Council": "Instagram-reel for de studerendes råd",
-"I helped make a reel encouraging students to join our activities, and I appear in it myself. [What you did: idea, filming, editing]":
+"I helped make a reel encouraging students to join our activities, and I appear in it myself. I was on camera, presenting the message to our fellow students.":
   "Jeg var med til at lave en reel, der skulle få flere studerende med til vores aktiviteter, og jeg medvirker selv i den. Jeg var med foran kameraet og formidlede budskabet til vores medstuderende.",
 "[Number] views on Instagram.": "+800 visninger på Instagram.",
 "Watch the reel": "Se reelen, og grin",
