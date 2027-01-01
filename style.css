@@ -91,3 +91,19 @@ a { color: #ffd0b0; }
 .skill-list li.dragging {
   transition: box-shadow 0.3s, background-color 0.3s;
 }
+
+#language-button {
+  display: block;
+  margin: 0 0 16px auto;
+  padding: 8px 16px;
+  font: inherit;
+  color: #ffd0b0;
+  background-color: transparent;
+  border: 2px solid #e07a3f;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+#language-button:hover {
+  background-color: #24407a;
+}
